@@ -1,0 +1,12 @@
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+
+savePrefix: ''
+enablePrePostScripts: true
+shellEmulator: true
+engineStrict: true
+publicHoistPattern:
+  - '*eslint*'
+  - '*prettier*'
+  - '@tsconfig/*'
