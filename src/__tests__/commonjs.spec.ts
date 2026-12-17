@@ -5,7 +5,7 @@ import dedent from 'dedent';
 import plugin from '../index';
 
 it('replace require("polyfill:{feature-name}") to require("{polyfill-library}")', async () => {
-  const config: import('@babel/core').TransformOptions = {
+  const config: import('@babel/core').InputOptions = {
     plugins: [
       [
         plugin,
@@ -40,7 +40,7 @@ it('replace require("polyfill:{feature-name}") to require("{polyfill-library}")'
 });
 
 it('when define "definitions" fields, replace require("polyfill:{feature-name}") to require("data:application/javascript;base64,{base64}")', async () => {
-  const config: import('@babel/core').TransformOptions = {
+  const config: import('@babel/core').InputOptions = {
     plugins: [
       [
         plugin,
@@ -78,7 +78,7 @@ it('when define "definitions" fields, replace require("polyfill:{feature-name}")
 });
 
 it('when targets support featues, remove require("polyfill:{feature-name}")', async () => {
-  const config: import('@babel/core').TransformOptions = {
+  const config: import('@babel/core').InputOptions = {
     plugins: [
       [
         plugin,
