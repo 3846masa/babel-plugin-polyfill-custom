@@ -41,24 +41,19 @@
   "devDependencies": {
     "@3846masa/configs": "github:3846masa/configs#14610c0fc249df918ba7d55a49d5639c634c0d75",
     "@babel/core": "7.29.7",
-    "@release-it/conventional-changelog": "11.0.1",
+    "@release-it/conventional-changelog": "12.0.2",
     "@types/babel__core": "7.20.5",
     "@types/lodash.get": "4.4.9",
     "@types/node": "20.19.43",
     "@types/semver": "7.8.0",
-    "conventional-changelog-conventionalcommits": "9.3.1",
+    "conventional-changelog-conventionalcommits": "10.4.1",
     "dedent": "1.7.2",
-    "release-it": "20.2.1",
+    "release-it": "21.2.0",
     "typescript": "6.0.3",
     "vitest": "4.1.11"
   },
   "peerDependencies": {
     "@babel/core": ">=7.0.0"
   },
-  "packageManager": "pnpm@10.34.6",
-  "pnpm": {
-    "overrides": {
-      "conventional-changelog-conventionalcommits": "$conventional-changelog-conventionalcommits"
-    }
-  }
+  "packageManager": "pnpm@10.34.6"
 }
