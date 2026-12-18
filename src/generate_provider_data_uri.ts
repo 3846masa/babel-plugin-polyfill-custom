@@ -70,7 +70,7 @@ export function generateProviderDataURI({ definitions, packageName, sourceType }
     );
   }
 
-  const result = transformFromAstSync(t.program(statements.flat()), void 0, {
+  const result = transformFromAstSync(t.program(statements.flat()), '', {
     compact: true,
     minified: true,
     sourceMaps: false,

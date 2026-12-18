@@ -87,5 +87,5 @@ declare module '@babel/helper-define-polyfill-provider' {
 
   export default function definePolyfillProvider<Options>(
     factory: PolyfillProvider<Options>,
-  ): (api: object, options: babel.PluginOptions | null | undefined, dirname: string) => babel.PluginObj;
+  ): (api: object, options: object | null | undefined, dirname: string) => babel.PluginObj;
 }
