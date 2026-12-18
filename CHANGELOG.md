@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.60](https://github.com/3846masa/babel-plugin-polyfill-custom/compare/v2.0.59...v2.0.60) (2026-12-18)
+
+### Bug Fixes
+
+* **npm:** update dependency @babel/helper-define-polyfill-provider to v1 ([#1861](https://github.com/3846masa/babel-plugin-polyfill-custom/issues/1861)) ([ea7b722](https://github.com/3846masa/babel-plugin-polyfill-custom/commit/ea7b722d142313ce01a5d114c03a663dacb77bc6))
+* **npm:** update dependency @mdn/browser-compat-data to v8 ([#1841](https://github.com/3846masa/babel-plugin-polyfill-custom/issues/1841)) ([9cf7346](https://github.com/3846masa/babel-plugin-polyfill-custom/commit/9cf7346178f8f8d9dab87631e1f19b3dd0f109e0))
+* **npm:** update dependency semver to v7.8.6 [security] ([#1941](https://github.com/3846masa/babel-plugin-polyfill-custom/issues/1941)) ([82a5f56](https://github.com/3846masa/babel-plugin-polyfill-custom/commit/82a5f56e1ccf0102ece8afd2e5b34e0b14332f00))
+
 ## [2.0.59](https://github.com/3846masa/babel-plugin-polyfill-custom/compare/v2.0.58...v2.0.59) (2026-06-23)
 
 ### Bug Fixes
