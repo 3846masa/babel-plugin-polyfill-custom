@@ -40,8 +40,8 @@ importers:
         specifier: 16.0.3
         version: 16.0.3(rollup@4.64.0)
       babel-plugin-polyfill-custom:
-        specifier: ^2.0.59
-        version: 2.0.59(@babel/core@8.1.8)
+        specifier: ^2.0.60
+        version: 2.0.60(@babel/core@8.1.8)
       rollup:
         specifier: 4.64.0
         version: 4.64.0
@@ -55,10 +55,6 @@ packages:
   '@babel/code-frame@8.1.8':
     resolution: {integrity: sha512-hGrKOLATDcAKhbZEZOvVCXmdPaDKNoD415hYBRtZ8uzfDmibQ9kYYOnemmQ/jQMrcocBrZc2cXuSyEjQB3+6nw==}
     engines: {node: ^22.18.0 || >=24.11.0}
-
-  '@babel/compat-data@7.29.7':
-    resolution: {integrity: sha512-locTkQyKvwIEgBzVrn8693ebc97F2U8ZHjbXwDXJ5Fn2TCpNwTlKcaKLkdHop5c/icOFE7qt7Q9JC5hnKNa6Gg==}
-    engines: {node: '>=6.9.0'}
 
   '@babel/compat-data@8.1.7':
     resolution: {integrity: sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==}
@@ -80,10 +76,6 @@ packages:
     resolution: {integrity: sha512-cRAn+9zU9NkP5tMcp39us190dtl6zxdKeOsqL/TaKeRuO63PvZWmAOWD9W+bP+RjeS9oucfqo1XnULeZdj2+1w==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@babel/helper-compilation-targets@7.29.7':
-    resolution: {integrity: sha512-wem6WaBj4NaVYVdNhLPPVacES6ZJ+KBBfSkTMD3YZxbP3rm3Di85tJU5ljaUNhaOynt+Aj0xruhYuzQBt8n71g==}
-    engines: {node: '>=6.9.0'}
-
   '@babel/helper-compilation-targets@8.1.5':
     resolution: {integrity: sha512-9Sf3WnKz3YU9FsVQX8Xh/djO6pRRS4uUVPsLfm2npMlHIPxweMsXcZmMspkaLmwsA6edrHw4WmmOKQawgjc8mA==}
     engines: {node: ^22.18.0 || >=24.11.0}
@@ -100,10 +92,11 @@ packages:
     peerDependencies:
       '@babel/core': ^8.0.0
 
-  '@babel/helper-define-polyfill-provider@0.6.8':
-    resolution: {integrity: sha512-47UwBLPpQi1NoWzLuHNjRoHlYXMwIJoBf7MFou6viC/sIHWYygpvr0B6IAyh5sBdA2nr2LPIRww8lfaUVQINBA==}
+  '@babel/helper-define-polyfill-provider@1.0.0':
+    resolution: {integrity: sha512-9jzVaTeZyXRDKTgUnNzcPQMO8y0ga3o+Z4fKjNet9Fcx7slgKa83qRbz0EwROSd6qO6CoEe/HQszqSPKb5lhkw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      '@babel/core': ^7.4.0 || ^8.0.0-0 <8.0.0
+      '@babel/core': ^7.4.0 || ^8.0.0
 
   '@babel/helper-globals@7.29.7':
     resolution: {integrity: sha512-3nQVUAtvkKH9zahfWgw96Jc/uFOmjACE1kQz82E2lqWmHBgjzbNlsC22nuQTfahmWeQtTq5nQ/4Nnd2A1wj4zA==}
@@ -134,10 +127,6 @@ packages:
   '@babel/helper-optimise-call-expression@8.1.5':
     resolution: {integrity: sha512-ON7qYxgfy+9wxVvdAx0tCjIQpCR/l3N02NHAqvGa8SQSiJRL5iMWAaDKSPBjAIvbmXKz/ozonoSXNFdcJavxnA==}
     engines: {node: ^22.18.0 || >=24.11.0}
-
-  '@babel/helper-plugin-utils@7.29.7':
-    resolution: {integrity: sha512-G7sHYigPY17oO5SYWnfD/0MTBwVR781S/JI643e/JhUYgVgWE/61SoW3NH9KWUKyKq5LVh3npif99Wkt6j86Jw==}
-    engines: {node: '>=6.9.0'}
 
   '@babel/helper-plugin-utils@8.1.5':
     resolution: {integrity: sha512-X3E0eEi4cxf7qho5pHWZcfbLOdbky490crz+HUzEKZAIJUrd6ug/4L/5GuFljOEPF46dojslJ6/pdhmrzTfDEw==}
@@ -176,10 +165,6 @@ packages:
   '@babel/helper-validator-identifier@8.1.8':
     resolution: {integrity: sha512-AsMTyD+ItvJOXOuGcAWztopWLgcJ1lm8EJzuaPLRF73jsQoQav09idG8ytLXKVixDZuaaU/x0Udp8+c9ixlj9w==}
     engines: {node: ^22.18.0 || >=24.11.0}
-
-  '@babel/helper-validator-option@7.29.7':
-    resolution: {integrity: sha512-N9ZErrD+yW5geCDtBqnOoxmR8+tNKiGuxKlDpuJxfsqpa2dFcexaziGAE/qoHLiDDreVNMupxGmSoNlyvsA3gw==}
-    engines: {node: '>=6.9.0'}
 
   '@babel/helper-validator-option@8.1.5':
     resolution: {integrity: sha512-56nVERcpvmUXKOZTalX2CY2AC1/TXGAzXOsvheWYbxOXOJQHHk3SaB5ONz/DNDt/dLeJ/eXhLPn8L3pvCKJA4A==}
@@ -596,8 +581,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@mdn/browser-compat-data@7.3.17':
-    resolution: {integrity: sha512-ZtcyRH/psFX4njAEvY898TH/VYknOaeEe2KJdldak4eDsj4MufSY2sXtBJ2IKjZ3jAvLUBRVf8+bv8q2xDHVDg==}
+  '@mdn/browser-compat-data@8.1.13':
+    resolution: {integrity: sha512-g1JR8GXfzPYUt7VhVAFmA+/hi9YwrLVe1ZphkICGj99WntzAvRZz1Saycfv/7DKleDGKHY0pUonJhDDAf4JQiQ==}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -815,8 +800,8 @@ packages:
     resolution: {integrity: sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg==}
     engines: {node: '>=6.5'}
 
-  babel-plugin-polyfill-custom@2.0.59:
-    resolution: {integrity: sha512-UFojK1p/D02qTMxvAdXhkry19cpt7Br/ArUjIX3pnpN6J5bAlZ5sJvnEcNLYWCavtQK87yCkLPyFWDt3EV80xg==}
+  babel-plugin-polyfill-custom@2.0.60:
+    resolution: {integrity: sha512-C+xtbAUDzl0SircHQMFqbtsL5R4B96++vegi579J4/E9182bIlU3ploLG0oeMeHnATJmJ0bts0ATPqBeE74hhw==}
     peerDependencies:
       '@babel/core': '>=7.0.0'
 
@@ -940,9 +925,6 @@ packages:
     resolution: {integrity: sha512-z+Uw/vLuy6gQe8cfaFWD7p0wVv8fJl3mbzXh33RS+0oW2wvUqiRXiQ69gLWSLpgB5/6sU+r6BlQR0MBILadqTQ==}
     deprecated: This package is deprecated. Use the optional chaining (?.) operator instead.
 
-  lru-cache@5.1.1:
-    resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
-
   magic-string@0.30.5:
     resolution: {integrity: sha512-7xlpfBaQaP/T6Vh8MO/EqXSW5En6INHEvEXQiuff7Gku0PWjU3uf6w/j9o7O+SpB5fOAkrI5HeoNgwjEO0pFsA==}
     engines: {node: '>=12'}
@@ -999,12 +981,8 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
-  semver@6.3.1:
-    resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
-    hasBin: true
-
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1044,9 +1022,6 @@ packages:
   workerpool@9.3.4:
     resolution: {integrity: sha512-TmPRQYYSAnnDiEB0P/Ytip7bFGvqnSU6I2BcuSw7Hx+JSg/DsUi5ebYfc8GYaSdpuvOcEs6dXxPurOYpe9QFwg==}
 
-  yallist@3.1.1:
-    resolution: {integrity: sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==}
-
   zousan@4.3.0:
     resolution: {integrity: sha512-CfD7JYBiURCD3oM4F7oxoFbhqfiYhw/BcPwl9YlSdcNhaUJ23qGpRhySMEhrZ2qMzDAUv3ZyvivFc+Qa/MJiUg==}
 
@@ -1062,8 +1037,6 @@ snapshots:
     dependencies:
       '@babel/helper-validator-identifier': 8.1.8
       js-tokens: 10.0.3
-
-  '@babel/compat-data@7.29.7': {}
 
   '@babel/compat-data@8.1.7': {}
 
@@ -1108,14 +1081,6 @@ snapshots:
     dependencies:
       '@babel/types': 8.1.8
 
-  '@babel/helper-compilation-targets@7.29.7':
-    dependencies:
-      '@babel/compat-data': 7.29.7
-      '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.28.1
-      lru-cache: 5.1.1
-      semver: 6.3.1
-
   '@babel/helper-compilation-targets@8.1.5':
     dependencies:
       '@babel/compat-data': 8.1.7
@@ -1142,16 +1107,12 @@ snapshots:
       regexpu-core: 6.6.0
       verkit: 0.5.0
 
-  '@babel/helper-define-polyfill-provider@0.6.8(@babel/core@8.1.8)':
+  '@babel/helper-define-polyfill-provider@1.0.0(@babel/core@8.1.8)':
     dependencies:
       '@babel/core': 8.1.8
-      '@babel/helper-compilation-targets': 7.29.7
-      '@babel/helper-plugin-utils': 7.29.7
-      debug: 4.4.3
+      '@babel/helper-compilation-targets': 8.1.5
+      '@babel/helper-plugin-utils': 8.1.5(@babel/core@8.1.8)
       lodash.debounce: 4.0.8
-      resolve: 1.22.11
-    transitivePeerDependencies:
-      - supports-color
 
   '@babel/helper-globals@7.29.7': {}
 
@@ -1187,8 +1148,6 @@ snapshots:
     dependencies:
       '@babel/types': 8.1.8
 
-  '@babel/helper-plugin-utils@7.29.7': {}
-
   '@babel/helper-plugin-utils@8.1.5(@babel/core@8.1.8)':
     dependencies:
       '@babel/core': 8.1.8
@@ -1219,8 +1178,6 @@ snapshots:
   '@babel/helper-validator-identifier@7.29.7': {}
 
   '@babel/helper-validator-identifier@8.1.8': {}
-
-  '@babel/helper-validator-option@7.29.7': {}
 
   '@babel/helper-validator-option@8.1.5': {}
 
@@ -1710,7 +1667,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mdn/browser-compat-data@7.3.17': {}
+  '@mdn/browser-compat-data@8.1.13': {}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -1853,16 +1810,14 @@ snapshots:
     dependencies:
       event-target-shim: 5.0.1
 
-  babel-plugin-polyfill-custom@2.0.59(@babel/core@8.1.8):
+  babel-plugin-polyfill-custom@2.0.60(@babel/core@8.1.8):
     dependencies:
       '@babel/core': 8.1.8
-      '@babel/helper-define-polyfill-provider': 0.6.8(@babel/core@8.1.8)
-      '@mdn/browser-compat-data': 7.3.17
+      '@babel/helper-define-polyfill-provider': 1.0.0(@babel/core@8.1.8)
+      '@mdn/browser-compat-data': 8.1.13
       fast-json-stable-stringify: 2.1.0
       lodash.get: 4.4.2
-      semver: 7.8.5
-    transitivePeerDependencies:
-      - supports-color
+      semver: 7.8.6
 
   baseline-browser-mapping@2.9.19: {}
 
@@ -1941,10 +1896,6 @@ snapshots:
 
   lodash.get@4.4.2: {}
 
-  lru-cache@5.1.1:
-    dependencies:
-      yallist: 3.1.1
-
   magic-string@0.30.5:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -2022,9 +1973,7 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.64.0
       fsevents: 2.3.3
 
-  semver@6.3.1: {}
-
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
@@ -2050,7 +1999,5 @@ snapshots:
   whatwg-fetch@3.6.20: {}
 
   workerpool@9.3.4: {}
-
-  yallist@3.1.1: {}
 
   zousan@4.3.0: {}
