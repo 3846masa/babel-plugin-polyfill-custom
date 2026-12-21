@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.61](https://github.com/3846masa/babel-plugin-polyfill-custom/compare/v2.0.60...v2.0.61) (2026-12-21)
+
+### Bug Fixes
+
+* **npm:** update dependency @mdn/browser-compat-data to v8.1.14 ([#1949](https://github.com/3846masa/babel-plugin-polyfill-custom/issues/1949)) ([dbb373d](https://github.com/3846masa/babel-plugin-polyfill-custom/commit/dbb373d8d6e01f0b62873cda1efd8f3df0fd224b))
+
 ## [2.0.60](https://github.com/3846masa/babel-plugin-polyfill-custom/compare/v2.0.59...v2.0.60) (2026-12-18)
 
 ### Bug Fixes
