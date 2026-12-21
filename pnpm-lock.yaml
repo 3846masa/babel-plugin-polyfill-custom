@@ -189,8 +189,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(@babel/core@8.1.8)
       '@mdn/browser-compat-data':
-        specifier: 8.1.13
-        version: 8.1.13
+        specifier: 8.1.14
+        version: 8.1.14
       fast-json-stable-stringify:
         specifier: 2.1.0
         version: 2.1.0
@@ -819,8 +819,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@mdn/browser-compat-data@8.1.13':
-    resolution: {integrity: sha512-g1JR8GXfzPYUt7VhVAFmA+/hi9YwrLVe1ZphkICGj99WntzAvRZz1Saycfv/7DKleDGKHY0pUonJhDDAf4JQiQ==}
+  '@mdn/browser-compat-data@8.1.14':
+    resolution: {integrity: sha512-nIUMIb8iiEJMU9B/gPRTn01WAgZ0xw1Ig6QHY/4FLe/J7WpwruAZfJXwtnI/iiHPoVsMgCuZEZzNv+uff4RBeA==}
 
   '@octokit/auth-token@6.0.0':
     resolution: {integrity: sha512-P4YJBPdPSpWTQ1NU4XYdvHvXJJDxM6YwpS0FZHRgP7YFkdVxsWcpWGy/NVqlAA7PcPCnMacXlRm1y2PFZRWL/w==}
@@ -3103,7 +3103,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@mdn/browser-compat-data@8.1.13': {}
+  '@mdn/browser-compat-data@8.1.14': {}
 
   '@octokit/auth-token@6.0.0': {}
 
