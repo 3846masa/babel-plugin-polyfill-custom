@@ -39,7 +39,7 @@
     "semver": "7.8.6"
   },
   "devDependencies": {
-    "@3846masa/configs": "github:3846masa/configs#c0a3c4e0380764d2d75984303af0b86e81c5bde0",
+    "@3846masa/configs": "github:3846masa/configs#189458b13dc6a90a080d320194b4e9bc8384bf7e",
     "@babel/core": "8.1.8",
     "@release-it/conventional-changelog": "12.0.2",
     "@types/babel__core": "7.20.5",
