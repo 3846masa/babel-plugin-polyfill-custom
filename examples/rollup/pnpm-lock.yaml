@@ -40,8 +40,8 @@ importers:
         specifier: 16.0.3
         version: 16.0.3(rollup@4.64.0)
       babel-plugin-polyfill-custom:
-        specifier: ^2.0.60
-        version: 2.0.60(@babel/core@8.1.9)
+        specifier: ^2.0.61
+        version: 2.0.61(@babel/core@8.1.9)
       rollup:
         specifier: 4.64.0
         version: 4.64.0
@@ -581,8 +581,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@mdn/browser-compat-data@8.1.13':
-    resolution: {integrity: sha512-g1JR8GXfzPYUt7VhVAFmA+/hi9YwrLVe1ZphkICGj99WntzAvRZz1Saycfv/7DKleDGKHY0pUonJhDDAf4JQiQ==}
+  '@mdn/browser-compat-data@8.1.14':
+    resolution: {integrity: sha512-nIUMIb8iiEJMU9B/gPRTn01WAgZ0xw1Ig6QHY/4FLe/J7WpwruAZfJXwtnI/iiHPoVsMgCuZEZzNv+uff4RBeA==}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -800,8 +800,8 @@ packages:
     resolution: {integrity: sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg==}
     engines: {node: '>=6.5'}
 
-  babel-plugin-polyfill-custom@2.0.60:
-    resolution: {integrity: sha512-C+xtbAUDzl0SircHQMFqbtsL5R4B96++vegi579J4/E9182bIlU3ploLG0oeMeHnATJmJ0bts0ATPqBeE74hhw==}
+  babel-plugin-polyfill-custom@2.0.61:
+    resolution: {integrity: sha512-zw59qgpx5KR7wLgSN6um1MCCl2P80MQsnVwDAEA0Il1VmKBCS40pw5ChKcrQfC8WsW+P7DsCTFvB43DIFiGv/A==}
     peerDependencies:
       '@babel/core': '>=7.0.0'
 
@@ -1667,7 +1667,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mdn/browser-compat-data@8.1.13': {}
+  '@mdn/browser-compat-data@8.1.14': {}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -1810,11 +1810,11 @@ snapshots:
     dependencies:
       event-target-shim: 5.0.1
 
-  babel-plugin-polyfill-custom@2.0.60(@babel/core@8.1.9):
+  babel-plugin-polyfill-custom@2.0.61(@babel/core@8.1.9):
     dependencies:
       '@babel/core': 8.1.9
       '@babel/helper-define-polyfill-provider': 1.0.0(@babel/core@8.1.9)
-      '@mdn/browser-compat-data': 8.1.13
+      '@mdn/browser-compat-data': 8.1.14
       fast-json-stable-stringify: 2.1.0
       lodash.get: 4.4.2
       semver: 7.8.6
