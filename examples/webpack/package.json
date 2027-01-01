@@ -16,6 +16,6 @@
     "babel-plugin-polyfill-custom": "^2.0.61",
     "circular-dependency-plugin": "5.2.2",
     "webpack": "5.114.5",
-    "webpack-cli": "7.2.3"
+    "webpack-cli": "7.3.4"
   }
 }
